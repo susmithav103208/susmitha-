@@ -1,0 +1,42 @@
+body {
+    background-color: #ecf0f1;
+    font-family: Arial, sans-serif;
+}
+
+/* Center everything neatly */
+.container {
+    width: 50%;
+    margin: auto;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Form styling */
+form {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 8px;
+}
